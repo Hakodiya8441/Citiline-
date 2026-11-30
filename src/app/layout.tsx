@@ -22,6 +22,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Citiline Technologies Pvt. Ltd. | IT & Consulting",
   description: "Built on trust, driven by innovation. We are your dedicated technology partner.",
+  other: {
+    "facebook-domain-verification": "pm9p2pvww9dxt5i236d2mweg547f0q",
+  },
 };
 
 export default function RootLayout({
